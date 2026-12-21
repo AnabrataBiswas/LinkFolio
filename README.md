@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./assets/logo.png" alt="PopWave Pro Logo" width="110" />
+
 # 📂 LinkFolio
 
 **A fast, file-manager-style link, video, and playlist organizer for Android.**  
