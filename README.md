@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/logo.png" alt="PopWave Pro Logo" width="110" />
+<img src="./assets/logo.png" alt="LinkFolio Logo" width="110" />
 
 # 📂 LinkFolio
 
